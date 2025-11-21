@@ -160,9 +160,6 @@
   .visible {
     visibility: visible;
   }
-  .fixed {
-    position: fixed;
-  }
   .relative {
     position: relative;
   }
@@ -183,9 +180,6 @@
     @media (width >= 96rem) {
       max-width: 96rem;
     }
-  }
-  .block {
-    display: block;
   }
   .transform {
     transform: var(--tw-rotate-x,) var(--tw-rotate-y,) var(--tw-rotate-z,) var(--tw-skew-x,) var(--tw-skew-y,);
